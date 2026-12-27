@@ -2,6 +2,8 @@
 
 <img src="assets/icon.png" alt="Kakashi app icon" width="180">
 
+The logo is an homage to Kakashi Hatake from *Naruto*.
+
 Kakashi is a lightweight Windows file transfer utility in development, built with Rust and Slint. Named after the Copy Ninja, it aims to make copying and moving files clear, dependable, and easy to control, particularly when working with USB drives.
 
 ## What Kakashi aims to do
@@ -16,3 +18,7 @@ The initial target is Windows 11 x64, with Windows 10 22H2 x64 compatibility tes
 ## Project status
 
 Kakashi is in the planning stage. The capabilities above are goals, not completed features. The development plan and user stories are in [docs/project-management](docs/project-management/).
+
+## License
+
+Kakashi is available under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-only).
